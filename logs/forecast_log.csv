@@ -68,3 +68,4 @@ date,fragility,zone,btc_price,horizon_days,threshold_pct,call,resolved_on,realiz
 2026-12-14,2.1,green,46875.95,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.3); DeFi TVL change, 14d (z=+1.5); Stablecoin supply change, 14d (z=-0.5)"
 2026-12-15,1.1,green,45554.31,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.4); DeFi TVL change, 14d (z=+1.5); Stablecoin supply change, 14d (z=-0.6)"
 2026-12-16,1.2,green,43887.17,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.6); DeFi TVL change, 14d (z=+1.7); Stablecoin supply change, 14d (z=-0.2)"
+2026-12-17,3.4,green,44990.72,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.4); DeFi TVL change, 14d (z=+1.4); Stablecoin supply change, 14d (z=-0.1)"
