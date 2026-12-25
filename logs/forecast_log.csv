@@ -62,7 +62,7 @@ date,fragility,zone,btc_price,horizon_days,threshold_pct,call,resolved_on,realiz
 2026-12-08,3.4,green,47657.13,14,-15.0,CALM: no accumulated fragility detected,2026-12-22,-7.71,true_negative,"Drawdown from 90-day high (z=+2.4); DeFi TVL change, 14d (z=+1.7); Stablecoin supply change, 14d (z=+0.7)"
 2026-12-09,1.1,green,48570.86,14,-15.0,CALM: no accumulated fragility detected,2026-12-23,-9.45,true_negative,"Drawdown from 90-day high (z=+2.2); DeFi TVL change, 14d (z=+1.5); Stablecoin supply change, 14d (z=+0.2)"
 2026-12-10,1.5,green,48089.2,14,-15.0,CALM: no accumulated fragility detected,2026-12-24,-8.54,true_negative,"Drawdown from 90-day high (z=+2.3); DeFi TVL change, 14d (z=+1.4); Stablecoin supply change, 14d (z=-0.1)"
-2026-12-11,1.0,green,46105.82,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.5); DeFi TVL change, 14d (z=+1.6); Stablecoin supply change, 14d (z=-0.1)"
+2026-12-11,1.0,green,46105.82,14,-15.0,CALM: no accumulated fragility detected,2026-12-25,-4.61,true_negative,"Drawdown from 90-day high (z=+2.5); DeFi TVL change, 14d (z=+1.6); Stablecoin supply change, 14d (z=-0.1)"
 2026-12-12,1.5,green,48041.04,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.2); DeFi TVL change, 14d (z=+1.4); Stablecoin supply change, 14d (z=-0.1)"
 2026-12-13,1.2,green,47914.29,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.2); DeFi TVL change, 14d (z=+1.3); Stablecoin supply change, 14d (z=-0.4)"
 2026-12-14,2.1,green,46875.95,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.3); DeFi TVL change, 14d (z=+1.5); Stablecoin supply change, 14d (z=-0.5)"
@@ -76,3 +76,4 @@ date,fragility,zone,btc_price,horizon_days,threshold_pct,call,resolved_on,realiz
 2026-12-22,1.8,green,44680.5,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.4); Stablecoin supply change, 14d (z=-0.1); DeFi TVL change, 14d (z=-0.3)"
 2026-12-23,1.4,green,47136.12,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.1); Stablecoin supply change, 14d (z=+0.3); DeFi TVL change, 14d (z=-0.5)"
 2026-12-24,4.8,green,47853.35,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+2.0); Stablecoin supply change, 14d (z=+0.5); DeFi TVL change, 14d (z=-0.3)"
+2026-12-25,1.8,green,49727.03,14,-15.0,CALM: no accumulated fragility detected,,,pending,"Drawdown from 90-day high (z=+1.9); Stablecoin supply change, 14d (z=+0.3); DeFi TVL change, 14d (z=-0.9)"
